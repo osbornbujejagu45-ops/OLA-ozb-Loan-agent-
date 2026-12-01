@@ -1,0 +1,6 @@
+{
+  "name": "OLA – OZB Loan Agent",
+  "description": "Independent loan marketing and financial facilitation platform guiding individuals and businesses across Tanzania toward suitable lending opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
